@@ -1,5 +1,42 @@
 # Changelog
 
+## 1.13.94
+
+### HDRI e viewport
+
+- Gli slider Environment Opacity, Intensity, Blur e Rotation aggiornano direttamente la viewport per una risposta più fluida.
+- Environment Rotation usa ora l'intervallo 0-360°, con lo zero all'inizio dello slider.
+- Il drag HDRI con Shift + tasto destro è stato velocizzato.
+- Aggiunto un HUD persistente in basso a sinistra con guida allo shortcut e valore della rotazione durante il trascinamento.
+- Posizione, mirino e testo dell'HUD si adattano alle dimensioni della viewport e alla scala UI di Blender.
+- Aggiunta in Advanced la spunta **Show HUD**.
+
+### Ray Tracing
+
+- Aggiunta in Advanced la spunta **Ray Tracing**, disattivata per impostazione predefinita.
+- Quando attiva, Orbit Light usa EEVEE Rendered, Screen Trace e Ambient Occlusion.
+- Disattivando Ray Tracing, la viewport ritorna a Material Preview.
+- HDRI, opacity, intensity, blur e rotation restano operativi anche nella modalità di qualità superiore.
+- Spegnendo Orbit Light vengono ripristinate le impostazioni EEVEE e viewport precedenti.
+
+### HDRI e Studio Setup
+
+- Creando uno Studio Setup vengono nascosti HDRI e HUD e diventano attive le luci Key, Fill e Rim.
+- Tornando a Orbit Light HDRI, il set generato viene rimosso e HDRI e HUD vengono ripristinati.
+- La sezione **Advanced** è stata spostata in fondo al pannello.
+
+### Viewport e materiali
+
+- UV Checker assegna automaticamente un materiale quando la mesh selezionata non ne possiede uno.
+- Il controllo di inversione usa il pulsante standard di Blender.
+- Allineamento corretto per Emission Strength e Normal Strength.
+
+### Aggiornamenti
+
+- Aggiunto il controllo aggiornamenti nelle preferenze dell'add-on.
+- Aggiunti collegamenti diretti a documentazione inglese, note di rilascio e video tutorial.
+- Aggiunto l'avviso nel pannello quando il manifest segnala una versione più recente.
+
 ## 1.13.63
 
 ### HDRI e interazione

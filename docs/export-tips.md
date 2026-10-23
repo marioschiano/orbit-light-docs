@@ -1,6 +1,6 @@
 # Consigli export
 
-L'export automatico FBX/OBJ/GLB è ancora in sviluppo nella versione 1.13.63. Nel frattempo puoi esportare con gli strumenti nativi di Blender.
+L'export automatico FBX/OBJ/GLB è ancora in sviluppo nella versione 1.13.94. Nel frattempo puoi esportare con gli strumenti nativi di Blender.
 
 ## Prima di esportare
 
@@ -20,4 +20,4 @@ La corrispondenza visiva dipende anche da shader, color management, normal forma
 - Verifica sempre normal OpenGL/DirectX e l'eventuale inversione del canale verde.
 
 !!! note
-    Il futuro workflow Bake/Export di Orbit Light è progettato per creare un modello finale semplificato e texture calibrate/packed. Non è ancora disponibile nella 1.13.63.
+    Il futuro workflow Bake/Export di Orbit Light è progettato per creare un modello finale semplificato e texture calibrate/packed. Non è ancora disponibile nella 1.13.94.

@@ -4,7 +4,9 @@ Le sezioni principali sono indipendenti: puoi usare soltanto l'HDRI, creare uno 
 
 ## HDRI e viewport
 
-Attiva **Orbit Light ON**, scegli l'HDRI e regola visibilità, luce, blur e rotazione. In **Viewport Display** puoi sovrapporre il wireframe o attivare un checker UV temporaneo.
+Attiva **Orbit Light ON**, scegli l'HDRI e regola visibilità, luce, blur e rotazione. Gli slider aggiornano direttamente la viewport per mantenere fluida l'interazione. In **Viewport Display** puoi sovrapporre il wireframe o attivare un checker UV temporaneo; se la mesh non ha materiali, Orbit Light ne assegna uno automaticamente.
+
+L'HUD in basso a sinistra ricorda lo shortcut e mostra la rotazione durante il drag. In **Advanced** puoi nasconderlo oppure attivare **Ray Tracing**, che passa a EEVEE Rendered con Screen Trace e Ambient Occlusion.
 
 ## Studio Setup
 
@@ -37,6 +39,8 @@ Con il Dome, **Keep Camera Inside** limita la distanza della camera in base alle
 
 Premi **Create Studio Setup** per creare o aggiornare il set. Il pulsante cestino rimuove gli elementi generati.
 
+La creazione dello studio nasconde HDRI e HUD e rende attive Key, Fill e Rim. Tornando alla modalità Orbit Light HDRI, il set generato viene rimosso e HDRI e HUD vengono ripristinati.
+
 ## Turntable
 
 ### Preview
@@ -68,7 +72,7 @@ Usa **Substance Painter Match** per allineare normal map, color space e display 
 
 ## Export
 
-La sezione Export rappresenta il modello finale previsto per FBX, OBJ e GLB. Nella versione 1.13.63 l'esportazione automatica non è ancora implementata; usa gli exporter nativi di Blender seguendo i [consigli export](export-tips.md).
+La sezione Export rappresenta il modello finale previsto per FBX, OBJ e GLB. Nella versione 1.13.94 l'esportazione automatica non è ancora implementata; usa gli exporter nativi di Blender seguendo i [consigli export](export-tips.md).
 
 ## Reset Default
 

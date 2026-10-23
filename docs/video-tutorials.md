@@ -1,6 +1,6 @@
 # Video Tutorials
 
-Questa sezione raccoglierà i video aggiornati per l'interfaccia **1.13.63**.
+Questa sezione raccoglierà i video aggiornati per l'interfaccia **1.13.94**.
 
 ## Argomenti previsti
 

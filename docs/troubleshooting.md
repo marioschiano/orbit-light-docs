@@ -3,7 +3,7 @@
 ## Non vedo l'HDRI
 
 - Attiva **Orbit Light ON**.
-- Passa a **Material Preview**.
+- Passa a **Material Preview**, oppure abilita **Advanced > Ray Tracing** per usare EEVEE Rendered.
 - Verifica che il file HDRI esista o scegli un'immagine dal picker.
 - Aumenta **Environment Opacity** se vuoi vedere anche lo sfondo.
 
@@ -11,7 +11,15 @@ Se il modello è illuminato ma lo sfondo non è visibile, l'opacità può essere
 
 ## Intensity, blur o rotation non cambiano la scena
 
-Controlla di essere in Material Preview e di non avere **Scene World** attivo nelle opzioni Viewport Shading. Se usi il campo HDRI, verifica che il percorso sia valido. Cambia temporaneamente **Environment Intensity** a un valore molto diverso per confermare l'aggiornamento.
+Controlla di essere in Material Preview oppure di avere attivo **Advanced > Ray Tracing**. Se usi il campo HDRI, verifica che il percorso sia valido. Cambia temporaneamente **Environment Intensity** a un valore molto diverso per confermare l'aggiornamento.
+
+## Ray Tracing rallenta la viewport
+
+È normale: EEVEE Rendered con Screen Trace e Ambient Occlusion richiede più risorse rispetto a Material Preview. Disattiva **Advanced > Ray Tracing** durante le regolazioni rapide e riattivalo per il controllo finale. Aggiorna inoltre i driver della GPU e riduci la complessità della scena se la navigazione rimane lenta.
+
+## L'HUD è tagliato o troppo vicino al bordo
+
+Dalla versione 1.13.93 l'HUD usa una posizione adattiva basata sulla viewport e sulla scala UI di Blender. Se appare ancora tagliato, verifica di usare la versione 1.13.94 e prova a chiudere e riaprire il 3D View dopo l'aggiornamento.
 
 ## La rotazione del mouse non parte
 
@@ -24,7 +32,7 @@ Con Orbit Light OFF lo shortcut viene lasciato a Blender.
 
 ## Disattivando Shadows cambiano anche le luci
 
-Nella 1.13.63 la spunta deve disattivare soltanto le ombre. Premi **Reset to Preset** per riallineare il rig, poi aggiorna lo Studio Setup. Se il problema continua, indica preset e versione Blender nel bug report.
+Nella 1.13.94 la spunta deve disattivare soltanto le ombre. Premi **Reset to Preset** per riallineare il rig, poi aggiorna lo Studio Setup. Se il problema continua, indica preset e versione Blender nel bug report.
 
 ## Il cyclorama o il Dome lasciano vedere il vuoto
 
@@ -43,7 +51,7 @@ Attiva **Keep Camera Aimed at Center** e premi nuovamente **Create Studio Setup*
 
 ## Il render copre l'interfaccia
 
-Orbit Light imposta il display del render su `NONE` durante Capture e turntable. Se Blender continua ad aprire Render Result, controlla di usare la 1.13.63 e riavvia Blender dopo l'aggiornamento.
+Orbit Light imposta il display del render su `NONE` durante Capture e turntable. Se Blender continua ad aprire Render Result, controlla di usare la 1.13.94 e riavvia Blender dopo l'aggiornamento.
 
 ## Blender sembra fermo durante il turntable
 

@@ -1,6 +1,6 @@
 # Riferimento impostazioni
 
-Riferimento dell'interfaccia di Orbit Light **1.13.63**.
+Riferimento dell'interfaccia di Orbit Light **1.13.94**.
 
 ## Controllo principale
 
@@ -19,7 +19,7 @@ Riferimento dell'interfaccia di Orbit Light **1.13.63**.
 | **Environment Opacity** | 0-100%; controlla solo la visibilità dello sfondo. Default 100%. |
 | **Environment Intensity** | 0-10; controlla la forza luminosa. Default 1.0. |
 | **Environment Blur** | 0-100%; blur nativo Material Preview. Default 100%. |
-| **Environment Rotation** | Da -360° a 360°; rotazione orizzontale dell'HDRI. |
+| **Environment Rotation** | Da 0° a 360°; rotazione orizzontale dell'HDRI. Lo zero si trova all'inizio dello slider. |
 | **Sensitivity** | Da 0,05 a 2 gradi per pixel di drag. Default 0,35. |
 | **Drag Target** | HDRI, Light oppure All Lights. |
 | **Shadows** | Sincronizza le ombre di scena/viewport senza spegnere le luci. Default attivo. |
@@ -30,7 +30,14 @@ Riferimento dell'interfaccia di Orbit Light **1.13.63**.
 |---|---|
 | **Wireframe Overlay** | Mostra la topologia degli oggetti. |
 | **Wireframe Opacity** | Regola l'opacità del wireframe; default 45%. |
-| **UV Checker** | Inserisce e rimuove nodi checker temporanei nello shader esistente. |
+| **UV Checker** | Inserisce e rimuove nodi checker temporanei. Se la mesh non ha materiali, ne assegna automaticamente uno dedicato. |
+
+## Advanced
+
+| Voce | Funzione |
+|---|---|
+| **Show HUD** | Mostra la guida Shift + RMB e il valore della rotazione in basso a sinistra. Default attivo. |
+| **Ray Tracing** | Passa a EEVEE Rendered e attiva Screen Trace con Ambient Occlusion. Disattivandolo ritorna a Material Preview. Default disattivo. |
 
 ## Studio Setup
 
@@ -105,7 +112,7 @@ Riferimento dell'interfaccia di Orbit Light **1.13.63**.
 
 ## Funzioni in sviluppo
 
-**Bake Textures** e l'export automatico **FBX / OBJ / GLB** sono disabilitati nella 1.13.63. **Bake Missing AO**, screenshot, MP4 e GIF sono invece operativi.
+**Bake Textures** e l'export automatico **FBX / OBJ / GLB** sono disabilitati nella 1.13.94. **Bake Missing AO**, screenshot, MP4 e GIF sono invece operativi.
 
 ## Reset Default
 

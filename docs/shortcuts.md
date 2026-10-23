@@ -16,6 +16,12 @@ Lo shortcut è intercettato soltanto con **Orbit Light ON**. Se Orbit Light è d
 
 **Sensitivity** cambia la risposta del trascinamento. Un valore basso consente regolazioni fini; un valore alto rende la rotazione più rapida.
 
+## HUD
+
+Con Orbit Light attivo, l'HUD rimane ancorato in basso a sinistra e ricorda la combinazione **Shift + RMB drag**. Durante il trascinamento mostra il valore della rotazione; al rilascio ritorna alla guida fissa.
+
+Posizione, mirino e testo si adattano alle dimensioni della viewport e alla scala dell'interfaccia di Blender. Puoi nascondere completamente l'HUD da **Advanced > Show HUD**.
+
 ## Centro dell'orbita
 
 Orbit Light calcola il centro dal modello e ignora gli oggetti generati dallo studio. Il target della camera e quello delle luci sono protetti e nascosti per evitare spostamenti accidentali.

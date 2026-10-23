@@ -18,7 +18,11 @@ Sì. Tutti i preset mostrano intensità e colore di Key, Fill e Rim. Alla prima 
 
 ## UV Checker sostituisce il materiale?
 
-No. Inserisce nodi temporanei nello shader già esistente e ripristina il Base Color quando lo disattivi.
+No, se la mesh possiede già un materiale. Orbit Light inserisce nodi temporanei nello shader esistente e ripristina il Base Color quando lo disattivi. Se la mesh non ha alcun materiale, ne crea e assegna automaticamente uno per rendere visibile il checker.
+
+## Ray Tracing cambia la modalità della viewport?
+
+Sì. Attivando **Advanced > Ray Tracing**, Orbit Light usa EEVEE Rendered con Screen Trace e Ambient Occlusion. Disattivandolo ritorna a Material Preview. L'HDRI selezionata e i controlli opacity, intensity, blur e rotation restano disponibili.
 
 ## Calibration modifica l'originale?
 
@@ -42,4 +46,4 @@ Nella cartella **Output Folder**. Il valore predefinito è `//orbit_light_captur
 
 ## Bake ed export sono completi?
 
-Nella 1.13.63 sono operativi **Bake Missing AO**, Capture, MP4 e GIF. Il bake completo delle texture calibrate e l'export automatico FBX/OBJ/GLB sono ancora in sviluppo.
+Nella 1.13.94 sono operativi **Bake Missing AO**, Capture, MP4 e GIF. Il bake completo delle texture calibrate e l'export automatico FBX/OBJ/GLB sono ancora in sviluppo.

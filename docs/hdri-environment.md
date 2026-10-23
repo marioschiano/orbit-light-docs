@@ -21,7 +21,7 @@ Formati gestiti: `.hdr`, `.exr`, `.tx`, `.jpg`, `.jpeg` e `.png`.
 | **Environment Opacity** | Cambia la visibilità dello sfondo senza ridurre la luce sul modello. |
 | **Environment Intensity** | Moltiplica la forza luminosa dell'HDRI da 0 a 10. |
 | **Environment Blur** | Usa il blur nativo di Material Preview. Non modifica il file HDRI. |
-| **Environment Rotation** | Ruota l'ambiente sull'asse orizzontale. |
+| **Environment Rotation** | Ruota l'ambiente da 0° a 360° sull'asse orizzontale. |
 | **Sensitivity** | Imposta i gradi applicati per ogni pixel trascinato. |
 | **Drag Target** | Sceglie cosa controllare con Shift + trascinamento destro. |
 | **Shadows** | Attiva o disattiva le ombre mantenendo invariati HDRI e preset luce. |
@@ -35,6 +35,12 @@ I valori iniziali sono: Opacity **100%**, Intensity **1.0**, Blur **100%**, Rota
 ## Blur
 
 Il blur è pensato per il lookdev veloce in Material Preview. Ammorbidisce soltanto la rappresentazione dell'ambiente; non sfoca le texture del modello e non riscrive l'HDRI.
+
+## Ray Tracing
+
+In **Advanced**, **Ray Tracing** attiva EEVEE Rendered, Screen Trace e Ambient Occlusion. Orbit Light continua a usare l'HDRI selezionata come ambiente di anteprima, quindi opacity, intensity, blur e rotation restano disponibili. Disattivando Ray Tracing la viewport ritorna a Material Preview.
+
+Ray Tracing migliora riflessi, contatto e illuminazione indiretta, ma richiede più risorse alla GPU. Per il lookdev rapido conviene lasciarlo disattivato; abilitalo quando vuoi valutare una preview di qualità superiore.
 
 ## Ombre
 
