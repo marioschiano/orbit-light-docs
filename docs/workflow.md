@@ -47,6 +47,14 @@ La creazione dello studio nasconde HDRI e HUD e rende attive Key, Fill e Rim. To
 
 Con una camera attiva, **Export A/B Comparison** salva `Look_A.png`, `Look_B.png` e `Comparison_AB.png` in una sottocartella dedicata. I due render usano lo stesso fotogramma e la stessa camera. La tavola mostra i titoli impostati, oppure **Look A** e **Look B** se li lasci vuoti. I due PNG singoli rimangono senza scritte.
 
+![Controlli Save A, Save B e campi dei titoli A e B nel pannello Orbit Light](img/orbit-light-titoli-ab.webp)
+
+*In **Titles & Output** assegni le etichette ai due setup.*
+
+[![Tavola esportata con Suzanne: Luce neutra a sinistra e Luce radente a destra](img/orbit-light-esempio-ab.webp)](img/orbit-light-esempio-ab.webp)
+
+*Tavola A/B esportata da Orbit Light: stesso modello, stessa inquadratura, due setup di luce.*
+
 ## Turntable
 
 ### Preview
