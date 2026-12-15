@@ -2,9 +2,25 @@
 
 **Orbit Light** è un toolkit di lookdev, controllo materiali e presentazione per Blender, creato da **Mario Schiano**. La guida descrive l’interfaccia della **versione di prova 1.14.0**, verificata con Blender **4.3.2**. La versione precedente **1.13.94** ha un pannello diverso.
 
-[![Schermata di Blender 4.3.2 con il pannello Orbit Light 1.14.0, confronto A/B e Quick Output](img/orbit-light-pannello.webp)](img/orbit-light-pannello.webp)
+<div class="ol-doc-pair" markdown="1">
 
-*Pannello di Orbit Light in Blender, con Suzanne come modello dimostrativo. Clicca sull’immagine per ingrandirla.*
+<div class="ol-doc-pair__copy" markdown="1">
+
+Apri **N → Orbit Light**. In alto trovi la rotazione HDRI, il confronto luci **A/B** e i comandi **Quick Output**. Le impostazioni di cattura e bake si aprono quando servono.
+
+Consulta il [riferimento illustrato delle impostazioni](settings-reference.md) per riconoscere ogni sezione. Clicca o tocca un’immagine per ingrandirla.
+
+[Apri la schermata completa del pannello](img/orbit-light-pannello.webp).
+
+</div>
+
+<div class="ol-doc-pair__figures" markdown="1">
+
+[![Pannello Orbit Light nella barra laterale di Blender, con rotazione HDRI, confronto A/B e Quick Output](img/orbit-light-pannello-dettaglio.webp)](img/orbit-light-pannello-dettaglio.webp)
+
+</div>
+
+</div>
 
 Orbit Light riunisce in un solo pannello il controllo dell'HDRI, un set fotografico con luci e fondale, screenshot, turntable MP4/GIF e una calibrazione PBR non distruttiva.
 

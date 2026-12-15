@@ -43,17 +43,31 @@ La creazione dello studio nasconde HDRI e HUD e rende attive Key, Fill e Rim. To
 
 ## Confronto luci A/B
 
+<div class="ol-doc-pair" markdown="1">
+
+<div class="ol-doc-pair__copy" markdown="1">
+
 **Save A** e **Save B** registrano due setup; **View A** e **View B** li richiamano senza cambiare inquadratura o materiali. Per salvare un look Studio o Hybrid, crea prima lo **Studio Setup**. I setup e i titoli facoltativi di **Titles & Output** restano nel file `.blend`.
 
 Con una camera attiva, **Export A/B Comparison** salva `Look_A.png`, `Look_B.png` e `Comparison_AB.png` in una sottocartella dedicata. I due render usano lo stesso fotogramma e la stessa camera. La tavola mostra i titoli impostati, oppure **Look A** e **Look B** se li lasci vuoti. I due PNG singoli rimangono senza scritte.
 
-![Controlli Save A, Save B e campi dei titoli A e B nel pannello Orbit Light](img/orbit-light-titoli-ab.webp)
+</div>
 
-*In **Titles & Output** assegni le etichette ai due setup.*
+<div class="ol-doc-pair__figures" markdown="1">
+
+[![Controlli Save, View ed Export A/B e titoli personalizzati](img/orbit-light-titoli-ab.webp)](img/orbit-light-titoli-ab.webp)
+
+</div>
+
+</div>
+
+<div class="ol-it-zoom" markdown="1">
 
 [![Tavola esportata con Suzanne: Luce neutra a sinistra e Luce radente a destra](img/orbit-light-esempio-ab.webp)](img/orbit-light-esempio-ab.webp)
 
 *Tavola A/B esportata da Orbit Light: stesso modello, stessa inquadratura, due setup di luce.*
+
+</div>
 
 ## Turntable
 
@@ -86,10 +100,24 @@ Usa **Substance Painter Match** per allineare normal map, color space e display 
 
 ### Verifica ed esporta Base Color e Roughness
 
+<div class="ol-doc-pair" markdown="1">
+
+<div class="ol-doc-pair__copy" markdown="1">
+
 1. Apri **Quick Output → Bake Settings**. Scegli la risoluzione (512 px, 1K, 2K o 4K), il margine e la cartella.
 2. Premi **Review & Bake Textures**. L’anteprima elenca nome degli oggetti, materiali usati, mappa UV, risoluzione, cartella e numero di PNG. Se selezioni delle copie Working visibili, vengono considerate solo quelle; altrimenti vengono considerate tutte le Working visibili.
 3. Il bake si blocca se le UV mancano, sono collassate o escono dal riquadro 0–1, oppure se manca un materiale Principled BSDF compatibile. Le UV devono essere già presenti; non vengono create automaticamente. L’anteprima non verifica le sovrapposizioni fra isole e non supporta UDIM.
 4. Conferma con **Bake PNGs**. Per ogni materiale usato da ciascun oggetto vengono scritte due mappe: **Base Color** in sRGB e **Roughness** in Non-Color. Il bake non incorpora le luci della scena. Un nuovo sottopercorso `OrbitLight_Bake_…` evita di sovrascrivere i risultati precedenti; materiali originali e Working non vengono sostituiti.
+
+</div>
+
+<div class="ol-doc-pair__figures" markdown="1">
+
+[![Finestra Review Texture Bake a 512 con due PNG, materiale e UV](img/orbit-light-verifica-bake.webp)](img/orbit-light-verifica-bake.webp)
+
+</div>
+
+</div>
 
 ## Export
 

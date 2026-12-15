@@ -51,6 +51,9 @@ markdown_extensions:
 extra_css:
   - stylesheets/orbit-light.css
 
+extra_javascript:
+  - javascripts/orbit-light-image-preview.js?v=1
+
 extra:
   alternate:
     - name: Italiano

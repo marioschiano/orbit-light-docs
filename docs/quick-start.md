@@ -10,9 +10,21 @@ I nomi dei comandi qui sotto si riferiscono alla **versione di prova 1.14.0**.
 4. Apri **HDRI Settings** e scegli una HDRI dall’anteprima oppure indica un file nel campo **HDRI**.
 5. Lavora in **Material Preview** per vedere materiali PBR, HDRI e blur in tempo reale.
 
-<p align="center">
-  <img src="img/placeholder-image.svg" alt="Pannello HDRI Environment" style="max-width:900px;width:100%;">
-</p>
+<div class="ol-doc-pair" markdown="1">
+
+<div class="ol-doc-pair__copy" markdown="1">
+
+Apri **HDRI Settings** per scegliere una mappa HDRI, importare una cartella e controllare opacità, intensità e sfocatura. La rotazione resta accessibile in alto nel pannello.
+
+</div>
+
+<div class="ol-doc-pair__figures" markdown="1">
+
+[![Sezione HDRI Settings di Orbit Light, con selettore e regolazioni](img/orbit-light-hdri.webp)](img/orbit-light-hdri.webp)
+
+</div>
+
+</div>
 
 Usa **Environment Intensity** per la luce e **Environment Opacity** solo per la visibilità dello sfondo. Portare l'opacità a zero non spegne l'illuminazione HDRI. Gli slider di opacity, intensity, blur e rotation aggiornano direttamente la viewport durante il trascinamento.
 
