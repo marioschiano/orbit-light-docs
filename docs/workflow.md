@@ -4,7 +4,7 @@ Le sezioni principali sono indipendenti: puoi usare soltanto l'HDRI, creare uno 
 
 ## HDRI e viewport
 
-Attiva **Orbit Light ON**, scegli l'HDRI e regola visibilità, luce, blur e rotazione. Gli slider aggiornano direttamente la viewport per mantenere fluida l'interazione. In **Viewport Display** puoi sovrapporre il wireframe o attivare un checker UV temporaneo; se la mesh non ha materiali, Orbit Light ne assegna uno automaticamente.
+Attiva **Orbit Light ON** e usa **HDRI Rotation** in alto. Apri **HDRI Settings** per scegliere l’HDRI e regolare visibilità, luce e blur. Gli slider aggiornano direttamente la viewport per mantenere fluida l'interazione. In **Viewport Display** puoi sovrapporre il wireframe o attivare un checker UV temporaneo; se la mesh non ha materiali, Orbit Light ne assegna uno automaticamente.
 
 L'HUD in basso a sinistra ricorda lo shortcut e mostra la rotazione durante il drag. In **Advanced** puoi nasconderlo oppure attivare **Ray Tracing**, che passa a EEVEE Rendered con Screen Trace e Ambient Occlusion.
 
@@ -41,15 +41,21 @@ Premi **Create Studio Setup** per creare o aggiornare il set. Il pulsante cestin
 
 La creazione dello studio nasconde HDRI e HUD e rende attive Key, Fill e Rim. Tornando alla modalità Orbit Light HDRI, il set generato viene rimosso e HDRI e HUD vengono ripristinati.
 
+## Confronto luci A/B
+
+**Save A** e **Save B** registrano due setup; **View A** e **View B** li richiamano senza cambiare inquadratura o materiali. Per salvare un look Studio o Hybrid, crea prima lo **Studio Setup**. I setup e i titoli facoltativi di **Titles & Output** restano nel file `.blend`.
+
+Con una camera attiva, **Export A/B Comparison** salva `Look_A.png`, `Look_B.png` e `Comparison_AB.png` in una sottocartella dedicata. I due render usano lo stesso fotogramma e la stessa camera. La tavola mostra i titoli impostati, oppure **Look A** e **Look B** se li lasci vuoti. I due PNG singoli rimangono senza scritte.
+
 ## Turntable
 
 ### Preview
 
-**Start Preview** ruota il modello nel viewport alla velocità indicata in gradi al secondo. **Stop Preview** ferma il movimento e ripristina la rotazione iniziale.
+In **Turntable Settings**, **Start Preview** ruota il modello nel viewport alla velocità indicata in gradi al secondo. **Stop Preview** ferma il movimento e ripristina la rotazione iniziale.
 
 ### Still Capture
 
-**Capture View** salva un PNG. Se esiste una camera attiva usa quella e renderizza con Eevee; senza camera cattura il viewport corrente. Il formato Square/16:9 aggiorna subito l'aspect ratio della camera.
+In **Quick Output**, **Capture View** salva un PNG. Con una camera attiva usa il motore scelto in **Capture & Render Settings**; senza camera cattura il viewport corrente. Il formato Square/16:9 aggiorna subito l'aspect ratio della camera.
 
 Con **Transparent PNG** il fondale generato viene escluso dalla cattura, senza cancellarlo dalla scena.
 
@@ -60,7 +66,7 @@ La creazione del turntable avviene in due fasi:
 1. **Rendering Frames**: Eevee renderizza dalla camera una sequenza JPEG qualità 92 usando la GPU.
 2. **Encoding**: i fotogrammi diventano un MP4 H.264 o una GIF.
 
-Ogni fase ha una percentuale da 0 a 100, dettaglio del fotogramma corrente e tempo trascorso. Il rendering non apre a tutto schermo la finestra Render Result e può essere annullato dal pulsante accanto a Create.
+Ogni fase ha una percentuale da 0 a 100, dettaglio del fotogramma corrente e tempo trascorso. Il rendering non apre a tutto schermo la finestra Render Result e può essere annullato con **Stop Turntable Export** in **Quick Output**, anche quando le impostazioni sono chiuse.
 
 Velocità e durata sono collegate: un giro completo è sempre 360°, quindi aumentando **Turntable Speed** diminuisce automaticamente **Video Duration**, e viceversa.
 
@@ -68,11 +74,18 @@ Velocità e durata sono collegate: un giro completo è sempre 360°, quindi aume
 
 Alla prima regolazione Orbit Light crea automaticamente una copia di lavoro. L'utente continua a lavorare sul modello visibile, mentre l'originale rimane intatto.
 
-Usa **Substance Painter Match** per allineare normal map, color space e display transform, poi calibra i canali. **Bake Missing AO** è già disponibile. Il bake completo delle texture calibrate è indicato nel pannello come funzione futura.
+Usa **Substance Painter Match** per allineare normal map, color space e display transform, poi calibra i canali. **Bake Missing AO** resta in **Calibration** ed è indipendente dal bake delle texture calibrate.
+
+### Verifica ed esporta Base Color e Roughness
+
+1. Apri **Quick Output → Bake Settings**. Scegli la risoluzione (512 px, 1K, 2K o 4K), il margine e la cartella.
+2. Premi **Review & Bake Textures**. L’anteprima elenca nome degli oggetti, materiali usati, mappa UV, risoluzione, cartella e numero di PNG. Se selezioni delle copie Working visibili, vengono considerate solo quelle; altrimenti vengono considerate tutte le Working visibili.
+3. Il bake si blocca se le UV mancano, sono collassate o escono dal riquadro 0–1, oppure se manca un materiale Principled BSDF compatibile. Le UV devono essere già presenti; non vengono create automaticamente. L’anteprima non verifica le sovrapposizioni fra isole e non supporta UDIM.
+4. Conferma con **Bake PNGs**. Per ogni materiale usato da ciascun oggetto vengono scritte due mappe: **Base Color** in sRGB e **Roughness** in Non-Color. Il bake non incorpora le luci della scena. Un nuovo sottopercorso `OrbitLight_Bake_…` evita di sovrascrivere i risultati precedenti; materiali originali e Working non vengono sostituiti.
 
 ## Export
 
-La sezione Export rappresenta il modello finale previsto per FBX, OBJ e GLB. Nella versione 1.13.94 l'esportazione automatica non è ancora implementata; usa gli exporter nativi di Blender seguendo i [consigli export](export-tips.md).
+La sezione Export rappresenta il modello finale previsto per FBX, OBJ e GLB. Nella versione di prova 1.14.0 l'esportazione automatica non è ancora implementata; usa gli exporter nativi di Blender seguendo i [consigli export](export-tips.md).
 
 ## Reset Default
 

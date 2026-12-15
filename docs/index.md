@@ -1,6 +1,6 @@
 # Orbit Light
 
-**Orbit Light** è un toolkit di lookdev, controllo materiali e presentazione per Blender, creato da **Mario Schiano**. La versione documentata è la **1.13.94** e richiede Blender **4.0 o successivo**.
+**Orbit Light** è un toolkit di lookdev, controllo materiali e presentazione per Blender, creato da **Mario Schiano**. La guida descrive l’interfaccia della **versione di prova 1.14.0**, verificata con Blender **4.3.2**. La versione precedente **1.13.94** ha un pannello diverso.
 
 <p align="center">
   <img src="img/placeholder-image.svg" alt="Panoramica di Orbit Light in Blender" style="max-width:900px;width:100%;">
@@ -10,7 +10,7 @@ Orbit Light riunisce in un solo pannello il controllo dell'HDRI, un set fotograf
 
 ## Funzioni principali
 
-- **HDRI Environment**: scegli o importa HDRI, quindi regola in tempo reale opacità dello sfondo, intensità, blur e rotazione.
+- **HDRI Settings**: scegli o importa HDRI, quindi regola in tempo reale opacità dello sfondo, intensità, blur e rotazione.
 - **Drag interattivo e HUD**: con **Shift + trascinamento destro** controlli HDRI, una Orbit Light oppure tutte le luci dello studio, con indicazione della rotazione nel viewport.
 - **Ray Tracing opzionale**: da Advanced attiva EEVEE Rendered, Screen Trace e Ambient Occlusion per una preview di qualità superiore.
 - **Viewport Display**: Wireframe Overlay e UV Checker temporaneo, con assegnazione automatica se la mesh non ha materiali.
@@ -20,8 +20,13 @@ Orbit Light riunisce in un solo pannello il controllo dell'HDRI, un set fotograf
 - **Substance Painter Match**: normal OpenGL/DirectX e trasformazioni colore PBR Neutral, ACES 2.0 o Standard sRGB.
 - **Bake Missing AO**: genera una mappa di occlusione dal modello corrente, senza richiedere un high poly.
 
-!!! info "Sviluppo in corso"
-    Il bake completo delle texture calibrate e l'export diretto FBX/OBJ/GLB sono visibili nel pannello ma non sono ancora operativi nella versione 1.13.94.
+### Novità della versione di prova
+
+- **Quick Output** raccoglie screenshot, turntable e bake. I parametri restano nelle sezioni richiudibili.
+- **Light Compare A/B** salva due setup di luce nella scena e li esporta con la stessa camera e lo stesso fotogramma. I titoli personalizzati compaiono sulla tavola PNG.
+- **Review & Bake Textures** controlla oggetti, materiali e UV prima di esportare **Base Color** e **Roughness** in PNG. **Bake Missing AO** resta separato.
+
+L’esportazione diretta FBX/OBJ/GLB e il bake degli altri canali non fanno parte di questa versione.
 
 ## Inizia qui
 

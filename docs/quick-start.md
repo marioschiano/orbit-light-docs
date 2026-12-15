@@ -1,11 +1,13 @@
 # Guida rapida
 
+I nomi dei comandi qui sotto si riferiscono alla **versione di prova 1.14.0**.
+
 ## 1. Attiva il lookdev HDRI
 
 1. Apri il modello in Blender.
 2. Nel 3D View premi **N** e apri **Orbit Light**.
 3. Attiva **Orbit Light ON**.
-4. Scegli una HDRI dall'anteprima oppure indica un file nel campo **HDRI**.
+4. Apri **HDRI Settings** e scegli una HDRI dall’anteprima oppure indica un file nel campo **HDRI**.
 5. Lavora in **Material Preview** per vedere materiali PBR, HDRI e blur in tempo reale.
 
 <p align="center">
@@ -16,7 +18,7 @@ Usa **Environment Intensity** per la luce e **Environment Opacity** solo per la 
 
 ## 2. Ruota la luce
 
-Scegli **Drag Target: HDRI**, poi tieni premuto **Shift** e trascina con il **tasto destro** nel 3D View. **Sensitivity** regola la velocità del drag. L'HUD in basso a sinistra mostra la scorciatoia e, durante la rotazione, il valore in gradi.
+Usa **HDRI Rotation** in alto, oppure apri **HDRI Settings**, scegli **Drag Target: HDRI**, poi tieni premuto **Shift** e trascina con il **tasto destro** nel 3D View. **Sensitivity** regola la velocità del drag. L'HUD in basso a sinistra mostra la scorciatoia e, durante la rotazione, il valore in gradi.
 
 Il comando funziona soltanto quando **Orbit Light ON** è attivo.
 
@@ -37,16 +39,22 @@ Quando crei lo studio, Orbit Light nasconde HDRI e HUD e usa le luci del set. Pr
 
 ## 4. Salva un'immagine o un turntable
 
-Apri **Turntable**.
+In **Quick Output**, premi **Capture View** per salvare un PNG. Imposta cartella, risoluzione e formato in **Capture & Render Settings**.
 
-- Per un'immagine, imposta cartella, risoluzione, formato Square/16:9 e premi **Capture View**.
-- Per controllare il movimento, premi **Start Preview**. Quando la fermi, la rotazione torna al valore iniziale.
-- Per il file finale scegli **MP4** o **GIF**, qualità e durata, quindi premi **Create MP4** o **Create GIF**.
-
-Orbit Light mostra separatamente l'avanzamento del rendering dei fotogrammi e quello della creazione del file finale.
+Apri **Turntable Settings** per scegliere MP4 o GIF, dimensioni, qualità e durata. **Start Preview** ti fa controllare il movimento e **Stop Preview** ripristina la rotazione iniziale. Per salvare il file torna a **Quick Output** e premi **Create Turntable MP4** o **Create Turntable GIF**. L’avanzamento e il pulsante di stop restano in vista.
 
 ## 5. Calibra un materiale
 
 Apri **Calibration** e modifica un parametro. Alla prima modifica Orbit Light crea automaticamente una copia di lavoro e mantiene intatti modello e materiali originali.
 
 Puoi quindi regolare diffuse, roughness, metallic, occlusion, normal ed emission. Per tornare ai valori iniziali usa **Reset Material Calibration**.
+
+## 6. Confronta due luci
+
+1. Imposta il primo look e premi **Save A**. Cambia la luce e premi **Save B**.
+2. Usa **View A** e **View B** per alternarli. In **Titles & Output** puoi aggiungere titoli come «Luce neutra» e «Luce radente».
+3. Con una camera attiva, premi **Export A/B Comparison**. Orbit Light salva due PNG singoli e una tavola affiancata nella cartella di output.
+
+## 7. Prova il bake a 512
+
+Con la copia **Working** visibile e dotata di UV nel riquadro 0–1, apri **Quick Output → Bake Settings** e seleziona **512 px**. Premi **Review & Bake Textures**: verifica oggetti, materiali, risoluzione e cartella. Se le UV sono mancanti o non utilizzabili, correggi l’oggetto indicato. Se il riepilogo è valido, conferma con **Bake PNGs**.

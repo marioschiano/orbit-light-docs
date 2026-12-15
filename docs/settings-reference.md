@@ -1,6 +1,6 @@
 # Riferimento impostazioni
 
-Riferimento dell'interfaccia di Orbit Light **1.13.94**.
+Riferimento dell’interfaccia della **versione di prova 1.14.0**.
 
 ## Controllo principale
 
@@ -9,7 +9,9 @@ Riferimento dell'interfaccia di Orbit Light **1.13.94**.
 | **Orbit Light ON/OFF** | Decide se Orbit Light intercetta Shift + trascinamento destro e applica i controlli interattivi. |
 | **Versione** | Mostra la versione installata in alto a destra. |
 
-## HDRI Environment
+## HDRI Settings
+
+**HDRI Rotation** resta sempre in alto; gli altri controlli HDRI sono nella sezione richiudibile.
 
 | Voce | Valori / funzione |
 |---|---|
@@ -59,13 +61,25 @@ Riferimento dell'interfaccia di Orbit Light **1.13.94**.
 | **Keep Camera Aimed at Center** | Mantiene la camera puntata verso un target centrale nascosto. |
 | **Create Studio Setup** | Crea o aggiorna rig, fondale e camera. |
 
+## Light Compare A/B e Quick Output
+
+| Controllo | Funzione |
+| --- | --- |
+| **Save A / Save B** | Salva il setup di luce nello slot della scena. |
+| **View A / View B** | Richiama il setup senza cambiare camera o materiali. |
+| **Titles & Output** | Titoli facoltativi e cartella della tavola PNG. |
+| **Export A/B Comparison** | Con camera attiva, salva i due PNG e la tavola. |
+| **Capture & Render Settings** | Cartella, formato e risoluzione dello still, trasparenza e qualità di rendering. |
+| **Bake Settings** | Cartella, risoluzione e margine delle texture calibrate. |
+| **Review & Bake Textures** | Mostra il riepilogo e segnala eventuali blocchi prima di generare i PNG. |
+
 ## Turntable: Preview e screenshot
 
 | Voce | Valori / funzione |
 |---|---|
 | **Turntable Speed** | 6-360 gradi al secondo; default 36. |
 | **Start/Stop Preview** | Avvia o ferma la rotazione interattiva e poi ripristina l'orientamento. |
-| **Output Folder** | Cartella condivisa da screenshot e turntable; default `//orbit_light_captures`. |
+| **Output Folder** | Cartella condivisa da screenshot, confronto A/B e turntable; default `//orbit_light_captures`. |
 | **Screenshot Preset** | 2K, 4K, 1080p oppure UHD. |
 | **Screenshot Format** | Square oppure 16:9. |
 | **Transparent PNG** | Salva in RGBA ed esclude il fondale generato. |
@@ -85,7 +99,7 @@ Riferimento dell'interfaccia di Orbit Light **1.13.94**.
 | **GIF FPS** | 5-24; default 12. |
 | **GIF Colors** | 32, 64, 128 o 256. Il formato GIF non può superare 256 colori per fotogramma. |
 | **GIF Palette** | Shared (Fast) oppure Per Frame (Best). |
-| **Create MP4/GIF** | Avvia rendering JPEG con Eevee e successiva codifica. |
+| **Create Turntable MP4/GIF** | Avvia rendering JPEG con Eevee e successiva codifica. |
 | **Step Progress** | Mostra percentuale, fase, dettagli e tempo. |
 
 ## Calibration
@@ -112,7 +126,7 @@ Riferimento dell'interfaccia di Orbit Light **1.13.94**.
 
 ## Funzioni in sviluppo
 
-**Bake Textures** e l'export automatico **FBX / OBJ / GLB** sono disabilitati nella 1.13.94. **Bake Missing AO**, screenshot, MP4 e GIF sono invece operativi.
+Il bake di **Base Color + Roughness** e **Bake Missing AO** sono operativi. Il bake degli altri canali e l’export automatico **FBX / OBJ / GLB** non sono inclusi nella versione di prova.
 
 ## Reset Default
 
