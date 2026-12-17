@@ -64,7 +64,7 @@ Puoi quindi regolare diffuse, roughness, metallic, occlusion, normal ed emission
 ## 6. Confronta due luci
 
 1. Imposta il primo look e premi **Save A**. Cambia la luce e premi **Save B**.
-2. Usa **View A** e **View B** per alternarli. In **Titles & Output** puoi aggiungere titoli come «Luce neutra» e «Luce radente».
+2. Usa **View A** e **View B** per alternarli. In **Titles & Output** puoi aggiungere titoli come «Neutral light» e «Raking light».
 3. Con una camera attiva, premi **Export A/B Comparison**. Orbit Light salva due PNG singoli e una tavola affiancata nella cartella di output.
 
 ## 7. Prova il bake a 512

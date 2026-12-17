@@ -79,12 +79,14 @@ html.ol-imgdialog-open { overflow: hidden; overscroll-behavior: none; }
   width: auto; height: auto; object-fit: contain; touch-action: none;
   user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
 }
+/* Match the ScanReady lightbox close button, including its initial focus state. */
 .ol-imgdialog__close {
-  appearance: none; position: absolute; z-index: 3;
-  top: max(12px, env(safe-area-inset-top)); right: max(12px, env(safe-area-inset-right));
+  -webkit-appearance: none; appearance: none;
+  display: block; position: fixed; z-index: 3;
+  top: 12px; right: 12px;
   width: 52px; height: 52px; padding: 0; box-sizing: border-box;
-  display: grid; place-items: center; border: 1px solid #fff;
-  border-radius: 50%; color: #fff; background: #20242c;
-  font: normal 32px/1 system-ui, sans-serif; cursor: pointer;
+  color: #fff; background: #20242c; border: 1px solid #fff; border-radius: 50%;
+  font-size: 32px; line-height: 44px; text-align: center;
+  box-shadow: none; outline: 0; cursor: pointer;
 }
-.ol-imgdialog__close:hover, .ol-imgdialog__close:focus-visible { background: #805100; outline: 2px solid #ffd88e; }
+.ol-imgdialog__close:hover, .ol-imgdialog__close:focus { background: #20242c; outline: 0; box-shadow: none; }

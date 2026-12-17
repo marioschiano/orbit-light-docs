@@ -63,7 +63,7 @@ Con una camera attiva, **Export A/B Comparison** salva `Look_A.png`, `Look_B.png
 
 <div class="ol-it-zoom" markdown="1">
 
-[![Tavola esportata con Suzanne: Luce neutra a sinistra e Luce radente a destra](img/orbit-light-esempio-ab.webp)](img/orbit-light-esempio-ab.webp)
+[![Tavola esportata con Suzanne: Neutral light a sinistra e Raking light a destra](img/orbit-light-esempio-ab.webp)](img/orbit-light-esempio-ab.webp)
 
 *Tavola A/B esportata da Orbit Light: stesso modello, stessa inquadratura, due setup di luce.*
 
