@@ -7,13 +7,25 @@
 
 ## Installare o aggiornare
 
+<div class="ol-doc-pair" markdown="1">
+
+<div class="ol-doc-pair__copy" markdown="1">
+
 1. In Blender apri **Edit > Preferences > Add-ons**.
 2. Apri il menu in alto a destra e scegli **Install from Disk...**.
 3. Seleziona il file ZIP della versione di prova che hai ricevuto, senza estrarlo.
 4. Conferma l'installazione e abilita **Orbit Light**.
 5. Se stai aggiornando una versione precedente, riavvia Blender prima di provarla.
 
+</div>
+
+<div class="ol-doc-pair__figures" markdown="1">
+
 [![Orbit Light installato ed espanso nella scheda Add-ons di Blender](img/orbit-light-preferences.webp)](img/orbit-light-preferences.webp)
+
+</div>
+
+</div>
 
 ## Aprire il pannello
 

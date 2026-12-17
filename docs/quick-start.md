@@ -20,7 +20,7 @@ Apri **HDRI Settings** per scegliere una mappa HDRI, importare una cartella e co
 
 <div class="ol-doc-pair__figures" markdown="1">
 
-[![Sezione HDRI Settings di Orbit Light, con selettore e regolazioni](img/orbit-light-hdri.webp)](img/orbit-light-hdri.webp)
+[![Sezione HDRI Settings di Orbit Light, con selettore e regolazioni](img/orbit-light-hdri-full.webp)](img/orbit-light-hdri-full.webp)
 
 </div>
 

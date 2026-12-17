@@ -45,7 +45,7 @@
 /* Screenshot affiancati alle opzioni nella guida italiana. */
 .md-typeset .ol-doc-pair {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.72fr);
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
   align-items: start;
   gap: 1.15rem;
   margin: 1.05rem 0 1.6rem;
@@ -60,7 +60,7 @@
   border: 1px solid var(--ol-border);
   box-shadow: var(--ol-shadow);
 }
-@media screen and (max-width: 980px) {
+@media screen and (max-width: 720px) {
   .md-typeset .ol-doc-pair { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
   .md-typeset .ol-doc-pair__figures img { width: auto; max-width: 100%; }
 }

@@ -2,9 +2,11 @@
 
 La sezione **HDRI Settings** controlla illuminazione e sfondo panoramico. Orbit Light usa una texture HDRI nel World, non una lampada, per l'illuminazione ambientale.
 
-[![Pannello HDRI Settings di Orbit Light in Blender](img/orbit-light-hdri-full.webp)](img/orbit-light-hdri-full.webp)
-
 ## Scegliere una HDRI
+
+<div class="ol-doc-pair" markdown="1">
+
+<div class="ol-doc-pair__copy" markdown="1">
 
 L'anteprima usa il picker Studio Light nativo di Blender. Un clic apre l'elenco delle HDRI disponibili e la scena si aggiorna alla selezione.
 
@@ -25,6 +27,16 @@ Formati gestiti: `.hdr`, `.exr`, `.tx`, `.jpg`, `.jpeg` e `.png`.
 | **Shadows** | Attiva o disattiva le ombre mantenendo invariati HDRI e preset luce. |
 
 I valori iniziali sono: Opacity **100%**, Intensity **1.0**, Blur **100%**, Rotation **0°** e Shadows **attive**.
+
+</div>
+
+<div class="ol-doc-pair__figures" markdown="1">
+
+[![Pannello HDRI Settings di Orbit Light in Blender](img/orbit-light-hdri-full.webp)](img/orbit-light-hdri-full.webp)
+
+</div>
+
+</div>
 
 ## Opacità e illuminazione
 
