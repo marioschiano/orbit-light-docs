@@ -2,7 +2,7 @@
 
 ## Requisiti
 
-- La versione di prova **1.14.0** è stata verificata con Blender **4.3.2**.
+- La versione di prova **1.14.5** è stata verificata con Blender **4.3.2**.
 - Il file ZIP completo di Orbit Light. Non estrarlo prima dell'installazione.
 
 ## Installare o aggiornare
@@ -33,7 +33,7 @@ Nel **3D View** premi **N** e apri la tab **Orbit Light**.
 
 Percorso: **View3D > Sidebar > Orbit Light**.
 
-La versione installata appare in alto a destra nel pannello. Per questa guida deve indicare **v1.14.0**. Questa è una build di prova, separata dal canale di aggiornamento automatico.
+La versione installata appare in alto a destra nel pannello. Per trovare le opzioni illustrate qui, verifica che sia **v1.14.5**. È una build di prova, separata dal canale di aggiornamento automatico; le schermate dei controlli invariati possono mostrare una versione precedente.
 
 ## Preferenze e aggiornamenti
 

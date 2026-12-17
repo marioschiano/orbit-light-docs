@@ -39,7 +39,7 @@ Con il Dome, **Keep Camera Inside** limita la distanza della camera in base alle
 
 Premi **Create Studio Setup** per creare o aggiornare il set. Il pulsante cestino rimuove gli elementi generati.
 
-La creazione dello studio nasconde HDRI e HUD e rende attive Key, Fill e Rim. Tornando alla modalità Orbit Light HDRI, il set generato viene rimosso e HDRI e HUD vengono ripristinati.
+In modalità **Studio** sono attive Key, Fill e Rim. **Switch to HDRI** nasconde luci e fondale generati senza cancellarli e mantiene camera e impostazioni. Seleziona **Studio** o **HDRI + Studio** per riattivare lo stesso set.
 
 ## Confronto luci A/B
 
@@ -85,8 +85,10 @@ Con **Transparent PNG** il fondale generato viene escluso dalla cattura, senza c
 
 La creazione del turntable avviene in due fasi:
 
-1. **Rendering Frames**: Eevee renderizza dalla camera una sequenza JPEG qualità 92 usando la GPU.
-2. **Encoding**: i fotogrammi diventano un MP4 H.264 o una GIF.
+1. **Rendering Frames**: Eevee renderizza dalla camera. Orbit Light salva una sequenza di JPEG intermedi a qualità 100, che resta un formato con perdita. **Render Quality** controlla i campioni Eevee.
+2. **Encoding**: i fotogrammi diventano un MP4 H.264 o una GIF. Per MP4, **Standard** è il default per condividere; **High** conserva più dettaglio a fronte di un file più grande. La GIF usa una palette fino a 256 colori per fotogramma.
+
+Modificare soltanto **MP4 Quality** non richiede un altro render se i JPEG sono ancora disponibili e scena e impostazioni di render sono compatibili. Il messaggio **Frames Reused** indica che viene eseguita solo la codifica.
 
 Ogni fase ha una percentuale da 0 a 100, dettaglio del fotogramma corrente e tempo trascorso. Il rendering non apre a tutto schermo la finestra Render Result e può essere annullato con **Stop Turntable Export** in **Quick Output**, anche quando le impostazioni sono chiuse.
 
@@ -121,7 +123,7 @@ Usa **Substance Painter Match** per allineare normal map, color space e display 
 
 ## Export
 
-La sezione Export rappresenta il modello finale previsto per FBX, OBJ e GLB. Nella versione di prova 1.14.0 l'esportazione automatica non è ancora implementata; usa gli exporter nativi di Blender seguendo i [consigli export](export-tips.md).
+La sezione Export rappresenta il modello finale previsto per FBX, OBJ e GLB. Nella versione di prova 1.14.5 l'esportazione automatica non è ancora implementata; usa gli exporter nativi di Blender seguendo i [consigli export](export-tips.md).
 
 ## Reset Default
 

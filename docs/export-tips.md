@@ -1,6 +1,6 @@
 # Consigli export
 
-Nella 1.14.0 di prova, **Prepare Export Model** crea una copia separata. Per scrivere un file FBX, OBJ o GLB usa gli strumenti nativi di Blender.
+Nella 1.14.5 di prova, **Prepare Export Model** crea una copia separata. Per scrivere un file FBX, OBJ o GLB usa gli strumenti nativi di Blender.
 
 ## Prima di esportare
 

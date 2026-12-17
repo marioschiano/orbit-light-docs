@@ -39,4 +39,4 @@ Se il modello non contiene una mappa di occlusione, scegli **512 px**, **1K**, *
 
 ## Bake delle texture calibrate
 
-Nella 1.14.0 di prova, **Quick Output → Review & Bake Textures** salva **Base Color** e **Roughness** come nuovi PNG sulle UV esistenti, senza incorporare la luce HDRI o le luci di scena. Prima di procedere controlla oggetti Working, materiali, UV e destinazione. Gli altri canali non fanno parte di questo bake.
+Nella 1.14.5 di prova, **Quick Output → Review & Bake Textures** salva **Base Color** e **Roughness** come nuovi PNG sulle UV esistenti, senza incorporare la luce HDRI o le luci di scena. Prima di procedere controlla oggetti Working, materiali, UV e destinazione. Gli altri canali non fanno parte di questo bake.

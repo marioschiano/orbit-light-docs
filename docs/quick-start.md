@@ -1,6 +1,6 @@
 # Guida rapida
 
-I nomi dei comandi qui sotto si riferiscono alla **versione di prova 1.14.0**.
+I nomi dei comandi qui sotto si riferiscono alla **versione di prova 1.14.5**.
 
 ## 1. Attiva il lookdev HDRI
 
@@ -47,13 +47,15 @@ Apri **Studio Setup**:
 
 Puoi modificare intensità e colore di Key, Fill e Rim. **Reset to Preset** ripristina il preset selezionato.
 
-Quando crei lo studio, Orbit Light nasconde HDRI e HUD e usa le luci del set. Premendo nuovamente il pulsante principale, il set viene rimosso e vengono ripristinati HDRI e HUD.
+Quando crei lo studio, Orbit Light usa le luci del set. **Switch to HDRI** nasconde luci e fondale senza eliminarli; **Studio** o **HDRI + Studio** li riattivano. Usa il cestino solo per rimuovere il set generato.
 
 ## 4. Salva un'immagine o un turntable
 
 In **Quick Output**, premi **Capture View** per salvare un PNG. Imposta cartella, risoluzione e formato in **Capture & Render Settings**.
 
-Apri **Turntable Settings** per scegliere MP4 o GIF, dimensioni, qualità e durata. **Start Preview** ti fa controllare il movimento e **Stop Preview** ripristina la rotazione iniziale. Per salvare il file torna a **Quick Output** e premi **Create Turntable MP4** o **Create Turntable GIF**. L’avanzamento e il pulsante di stop restano in vista.
+Apri **Turntable Settings** per scegliere il formato e la durata. Per un video da condividere, parti da **MP4 · 1080p · 16:9 · 24 fps · Standard**. **Start Preview** mostra il movimento e **Stop Preview** ripristina la rotazione iniziale.
+
+In **Quick Output**, premi **Create Turntable MP4** o **Create Turntable GIF**. Se vuoi confrontare due compressioni MP4, cambia solo **MP4 Quality** da **Standard** a **High** e premi di nuovo lo stesso pulsante. Se i JPEG compatibili sono ancora disponibili, Orbit Light li riutilizza senza renderizzarli di nuovo. Vedi il [riferimento MP4 e GIF](settings-reference.md#turntable-mp4-e-gif).
 
 ## 5. Calibra un materiale
 

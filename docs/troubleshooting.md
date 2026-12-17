@@ -32,7 +32,7 @@ Con Orbit Light OFF lo shortcut viene lasciato a Blender.
 
 ## Disattivando Shadows cambiano anche le luci
 
-Nella versione di prova 1.14.0 la spunta disattiva soltanto le ombre. Premi **Reset to Preset** per riallineare il rig, poi aggiorna lo Studio Setup. Se il problema continua, indica preset e versione Blender nel bug report.
+Nella versione di prova 1.14.5 la spunta disattiva soltanto le ombre. Premi **Reset to Preset** per riallineare il rig, poi aggiorna lo Studio Setup. Se il problema continua, indica preset e versione Blender nel bug report.
 
 ## Il cyclorama o il Dome lasciano vedere il vuoto
 

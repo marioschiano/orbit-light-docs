@@ -1,6 +1,6 @@
 # Riferimento impostazioni
 
-Riferimento del pannello **N → Orbit Light** e delle preferenze della **versione di prova 1.14.0**. Le schermate sono state catturate in Blender 4.3.2 con interfaccia inglese: fai clic o tocca un’immagine per ingrandirla.
+Riferimento del pannello **N → Orbit Light** e delle preferenze della **versione di prova 1.14.5**. Le schermate sono state catturate in Blender 4.3.2 con interfaccia inglese. Alcune immagini dei controlli invariati provengono da una build precedente. Fai clic o tocca un’immagine per ingrandirla.
 
 ## Controllo principale
 
@@ -11,6 +11,7 @@ Riferimento del pannello **N → Orbit Light** e delle preferenze della **versio
 | Voce | Funzione |
 |---|---|
 | **Orbit Light ON/OFF** | Decide se Orbit Light intercetta Shift + trascinamento destro e applica i controlli interattivi. |
+| **Switch to HDRI** | Appare quando Studio è attivo. Nasconde luci e fondale generati, nel viewport e nel render, senza cancellarli. Tornando a **Studio** o **HDRI + Studio** ritrovi lo stesso set. |
 | **Versione** | Mostra la versione installata in alto a destra. |
 | **HDRI / Studio / HDRI + Studio** | Sceglie fra la luce ambientale, le luci Key/Fill/Rim e la combinazione delle due. In modalità Studio, il cursore HDRI è disattivato. |
 
@@ -210,26 +211,27 @@ Salva più inquadrature della stessa scena senza duplicare la camera. Serve una 
 | **Start Preview / Stop Preview** | Avvia o ferma l’anteprima nel viewport. Quando la fermi, Orbit Light ripristina l’orientamento di partenza. |
 | **Show Diagnostic Timing Report** | Mostra i tempi di ogni fase dopo un export. Il report si può copiare con **Copy Timing Report**. |
 | **Open Folder When Finished** | Apre la cartella di destinazione al termine di un export riuscito. |
-| **Video Preset** | Preview 512, 1080p, 2K, 4K. |
+| **Video Preset** | Preview 512, 1080p, 2K, 4K. Nei nuovi progetti il default è **1080p in 16:9 (1920 × 1080)**. |
+| **MP4 Quality** | **Standard** (predefinita) offre un file più leggero. **High** comprime meno e genera un file più grande. Non cambia risoluzione, FPS o campioni di render. Visibile solo per MP4. |
 | **GIF Resolution** | 512, 768 o 1024 px. |
 | **Video Format** | Square oppure 16:9; aggiorna camera e output. |
-| **Render Quality** | Fast 16 sample, Balanced 32 sample, High 64 sample Eevee. |
+| **Render Quality** | Campioni Eevee: Fast 16, Balanced 32, High 64. Regola il render, non la compressione. Preview 512 limita i campioni per le prove. |
 | **Video Duration** | 1-60 secondi per un giro di 360°. |
-| **Video FPS** | Valore libero da 1 a 120; preset 24, 30, 60 o Custom. Default 30. |
+| **Video FPS** | Valore libero da 1 a 120; preset 24, 30, 60 o Custom. Default **24 fps**. |
 | **GIF FPS** | 5-24; default 12. |
 | **GIF Colors** | 32, 64, 128 o 256. Il formato GIF non può superare 256 colori per fotogramma. |
 | **GIF Palette** | Shared (Fast) oppure Per Frame (Best). |
 | **GIF Total Frames** | Con un valore maggiore di zero imposti il numero di fotogrammi invece degli FPS. |
-| **Create Turntable MP4/GIF** | Avvia rendering JPEG con Eevee e successiva codifica. |
+| **Create Turntable MP4/GIF** | Renderizza con Eevee in JPEG qualità 100 e poi codifica. Se trova fotogrammi compatibili li riutilizza. |
 | **Progress / Stop Turntable Export** | In **Quick Output** vedi percentuale, fase, dettaglio e tempo. Usa il pulsante Stop per interrompere l’export in corso. |
 
 </div>
 
 <div class="ol-doc-pair__figures" markdown="1">
 
-[![Turntable Settings con opzioni MP4](img/orbit-light-mp4.webp)](img/orbit-light-mp4.webp)
+[![Turntable Settings con opzioni MP4](img/orbit-light-mp4-v1145.webp)](img/orbit-light-mp4-v1145.webp)
 
-[![Turntable Settings con opzioni GIF](img/orbit-light-gif.webp)](img/orbit-light-gif.webp)
+[![Turntable Settings con opzioni GIF](img/orbit-light-gif-v1145.webp)](img/orbit-light-gif-v1145.webp)
 
 [![Turntable durante l’anteprima reale, con Stop Preview](img/orbit-light-preview-running.webp)](img/orbit-light-preview-running.webp)
 

@@ -1,6 +1,6 @@
 # Orbit Light
 
-**Orbit Light** è un toolkit di lookdev, controllo materiali e presentazione per Blender, creato da **Mario Schiano**. La guida descrive l’interfaccia della **versione di prova 1.14.0**, verificata con Blender **4.3.2**. La versione precedente **1.13.94** ha un pannello diverso.
+**Orbit Light** è un toolkit di lookdev, controllo materiali e presentazione per Blender, creato da **Mario Schiano**. La guida descrive l’interfaccia della **versione di prova 1.14.5**, verificata con Blender **4.3.2**. La versione precedente **1.13.94** ha un pannello diverso.
 
 <div class="ol-doc-pair" markdown="1">
 

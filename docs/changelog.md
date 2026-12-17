@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.14.5 (versione di prova)
+
+- **MP4 Quality** separa la compressione H.264 dai campioni di render. Default per i nuovi progetti: Standard, Full HD 16:9, 24 fps.
+- I fotogrammi intermedi del turntable sono JPEG a qualità 100. Passare da Standard a High può riutilizzare i fotogrammi compatibili già generati.
+- La codifica GIF mantiene i toni del render senza schiarire le ombre e rispetta la durata impostata.
+- **Switch to HDRI** nasconde luci e fondale dello studio senza cancellarli.
+
 ## 1.13.94
 
 ### HDRI e viewport
