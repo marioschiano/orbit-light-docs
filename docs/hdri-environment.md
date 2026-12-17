@@ -3,7 +3,7 @@
 La sezione **HDRI Environment** controlla illuminazione e sfondo panoramico. Orbit Light usa una texture HDRI nel World, non una lampada, per l'illuminazione ambientale.
 
 <p align="center">
-  <img src="img/placeholder-image.svg" alt="Sezione HDRI Environment di Orbit Light" style="max-width:900px;width:100%;">
+  <img src="img/placeholder-image.svg?v=2" alt="Sezione HDRI Environment di Orbit Light" style="max-width:900px;width:100%;">
 </p>
 
 ## Scegliere una HDRI

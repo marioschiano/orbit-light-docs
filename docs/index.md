@@ -10,13 +10,13 @@ Apri **N → Orbit Light**. In alto trovi la rotazione HDRI, il confronto luci *
 
 Consulta il [riferimento illustrato delle impostazioni](settings-reference.md) per riconoscere ogni sezione. Clicca o tocca un’immagine per ingrandirla.
 
-[Apri la schermata completa del pannello](img/orbit-light-pannello.webp).
+[Apri la schermata completa del pannello](img/orbit-light-pannello.webp?v=2).
 
 </div>
 
 <div class="ol-doc-pair__figures" markdown="1">
 
-[![Pannello Orbit Light nella barra laterale di Blender, con rotazione HDRI, confronto A/B e Quick Output](img/orbit-light-pannello-dettaglio.webp)](img/orbit-light-pannello-dettaglio.webp)
+[![Pannello Orbit Light nella barra laterale di Blender, con rotazione HDRI, confronto A/B e Quick Output](img/orbit-light-pannello-dettaglio.webp?v=2)](img/orbit-light-pannello-dettaglio.webp?v=2)
 
 </div>
 

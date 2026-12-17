@@ -17,7 +17,7 @@ Riferimento dell’interfaccia della **versione di prova 1.14.0**.
 
 <div class="ol-doc-pair__figures" markdown="1">
 
-[![Pannello principale con Orbit Light ON, modalità di luce, rotazione HDRI, confronto A/B e Quick Output](img/orbit-light-pannello-dettaglio.webp)](img/orbit-light-pannello-dettaglio.webp)
+[![Pannello principale con Orbit Light ON, modalità di luce, rotazione HDRI, confronto A/B e Quick Output](img/orbit-light-pannello-dettaglio.webp?v=2)](img/orbit-light-pannello-dettaglio.webp?v=2)
 
 </div>
 
@@ -153,7 +153,7 @@ Riferimento dell’interfaccia della **versione di prova 1.14.0**.
 
 <div class="ol-doc-pair__figures" markdown="1">
 
-[![Save, View ed Export A/B, con i titoli personalizzati](img/orbit-light-titoli-ab.webp)](img/orbit-light-titoli-ab.webp)
+[![Save, View ed Export A/B, con i titoli personalizzati](img/orbit-light-titoli-ab.webp?v=2)](img/orbit-light-titoli-ab.webp?v=2)
 
 </div>
 

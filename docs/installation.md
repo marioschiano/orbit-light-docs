@@ -14,7 +14,7 @@
 5. Se stai aggiornando una versione precedente, riavvia Blender prima di provarla.
 
 <p align="center">
-  <img src="img/placeholder-image.svg" alt="Installazione di Orbit Light in Blender" style="max-width:900px;width:100%;">
+  <img src="img/placeholder-image.svg?v=2" alt="Installazione di Orbit Light in Blender" style="max-width:900px;width:100%;">
 </p>
 
 ## Aprire il pannello

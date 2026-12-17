@@ -55,7 +55,7 @@ Con una camera attiva, **Export A/B Comparison** salva `Look_A.png`, `Look_B.png
 
 <div class="ol-doc-pair__figures" markdown="1">
 
-[![Controlli Save, View ed Export A/B e titoli personalizzati](img/orbit-light-titoli-ab.webp)](img/orbit-light-titoli-ab.webp)
+[![Controlli Save, View ed Export A/B e titoli personalizzati](img/orbit-light-titoli-ab.webp?v=2)](img/orbit-light-titoli-ab.webp?v=2)
 
 </div>
 
@@ -63,7 +63,7 @@ Con una camera attiva, **Export A/B Comparison** salva `Look_A.png`, `Look_B.png
 
 <div class="ol-it-zoom" markdown="1">
 
-[![Tavola esportata con Suzanne: Neutral light a sinistra e Raking light a destra](img/orbit-light-esempio-ab.webp)](img/orbit-light-esempio-ab.webp)
+[![Tavola esportata con Suzanne: Neutral light a sinistra e Raking light a destra](img/orbit-light-esempio-ab.webp?v=2)](img/orbit-light-esempio-ab.webp?v=2)
 
 *Tavola A/B esportata da Orbit Light: stesso modello, stessa inquadratura, due setup di luce.*
 
