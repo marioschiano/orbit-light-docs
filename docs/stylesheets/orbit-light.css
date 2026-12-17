@@ -90,11 +90,11 @@ html.ol-imgdialog-open { overflow: hidden; overscroll-behavior: none; }
   font-size: 2rem; line-height: 1; text-align: center;
   box-shadow: none; outline: 0; cursor: pointer;
 }
-.ol-imgdialog__close:hover, .ol-imgdialog__close:focus-visible { background: #4caf50; }
+.ol-imgdialog__close:hover, .ol-imgdialog__close:focus-visible { background: var(--ol-orange); color: #20242c; }
 @media screen and (max-width: 720px) {
-  .ol-imgdialog__close, .ol-imgdialog__close:hover {
+  .ol-imgdialog__close, .ol-imgdialog__close:hover, .ol-imgdialog__close:focus-visible {
     top: 12px; right: 12px; width: 52px; height: 52px;
-    background: #20242c; border-color: #fff;
+    background: #20242c; color: #fff; border-color: #fff;
     font-size: 32px; line-height: 44px;
   }
 }
