@@ -19,7 +19,7 @@ Controlla di essere in Material Preview oppure di avere attivo **Advanced > Ray 
 
 ## L'HUD è tagliato o troppo vicino al bordo
 
-Dalla versione 1.13.93 l'HUD usa una posizione adattiva basata sulla viewport e sulla scala UI di Blender. Se appare ancora tagliato, verifica di usare la versione 1.13.94 e prova a chiudere e riaprire il 3D View dopo l'aggiornamento.
+Dalla versione 1.13.93 l'HUD usa una posizione adattiva basata sulla viewport e sulla scala UI di Blender. Se appare ancora tagliato, controlla la versione installata e prova a chiudere e riaprire il 3D View dopo l'aggiornamento.
 
 ## La rotazione del mouse non parte
 
@@ -32,7 +32,7 @@ Con Orbit Light OFF lo shortcut viene lasciato a Blender.
 
 ## Disattivando Shadows cambiano anche le luci
 
-Nella 1.13.94 la spunta deve disattivare soltanto le ombre. Premi **Reset to Preset** per riallineare il rig, poi aggiorna lo Studio Setup. Se il problema continua, indica preset e versione Blender nel bug report.
+Nella versione di prova 1.14.0 la spunta disattiva soltanto le ombre. Premi **Reset to Preset** per riallineare il rig, poi aggiorna lo Studio Setup. Se il problema continua, indica preset e versione Blender nel bug report.
 
 ## Il cyclorama o il Dome lasciano vedere il vuoto
 
@@ -51,7 +51,7 @@ Attiva **Keep Camera Aimed at Center** e premi nuovamente **Create Studio Setup*
 
 ## Il render copre l'interfaccia
 
-Orbit Light imposta il display del render su `NONE` durante Capture e turntable. Se Blender continua ad aprire Render Result, controlla di usare la 1.13.94 e riavvia Blender dopo l'aggiornamento.
+Orbit Light imposta il display del render su `NONE` durante Capture e turntable. Se Blender continua ad aprire Render Result, controlla la versione installata e riavvia Blender dopo l'aggiornamento.
 
 ## Blender sembra fermo durante il turntable
 

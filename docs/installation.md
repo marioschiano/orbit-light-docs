@@ -13,9 +13,7 @@
 4. Conferma l'installazione e abilita **Orbit Light**.
 5. Se stai aggiornando una versione precedente, riavvia Blender prima di provarla.
 
-<p align="center">
-  <img src="img/placeholder-image.svg?v=2" alt="Installazione di Orbit Light in Blender" style="max-width:900px;width:100%;">
-</p>
+[![Orbit Light installato ed espanso nella scheda Add-ons di Blender](img/orbit-light-preferences.webp)](img/orbit-light-preferences.webp)
 
 ## Aprire il pannello
 
@@ -27,4 +25,4 @@ La versione installata appare in alto a destra nel pannello. Per questa guida de
 
 ## Preferenze e aggiornamenti
 
-Nelle preferenze dell'add-on trovi i collegamenti a documentazione, note di rilascio e video tutorial, oltre al pulsante **Check for Updates**. Il controllo confronta la versione installata con il manifest pubblicato da Orbit Light e segnala quando è disponibile una versione più recente.
+Nelle preferenze dell'add-on trovi i collegamenti a documentazione, note di rilascio e video tutorial, oltre al pulsante **Check for Updates**. Il controllo confronta la versione installata con il manifest pubblicato da Orbit Light e segnala quando è disponibile una versione più recente. Vedi tutti i comandi in [Preferenze dell’add-on](settings-reference.md#preferenze-delladd-on).

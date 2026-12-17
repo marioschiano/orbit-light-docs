@@ -1,10 +1,8 @@
 # HDRI Environment
 
-La sezione **HDRI Environment** controlla illuminazione e sfondo panoramico. Orbit Light usa una texture HDRI nel World, non una lampada, per l'illuminazione ambientale.
+La sezione **HDRI Settings** controlla illuminazione e sfondo panoramico. Orbit Light usa una texture HDRI nel World, non una lampada, per l'illuminazione ambientale.
 
-<p align="center">
-  <img src="img/placeholder-image.svg?v=2" alt="Sezione HDRI Environment di Orbit Light" style="max-width:900px;width:100%;">
-</p>
+[![Pannello HDRI Settings di Orbit Light in Blender](img/orbit-light-hdri-full.webp)](img/orbit-light-hdri-full.webp)
 
 ## Scegliere una HDRI
 
@@ -21,7 +19,7 @@ Formati gestiti: `.hdr`, `.exr`, `.tx`, `.jpg`, `.jpeg` e `.png`.
 | **Environment Opacity** | Cambia la visibilità dello sfondo senza ridurre la luce sul modello. |
 | **Environment Intensity** | Moltiplica la forza luminosa dell'HDRI da 0 a 10. |
 | **Environment Blur** | Usa il blur nativo di Material Preview. Non modifica il file HDRI. |
-| **Environment Rotation** | Ruota l'ambiente da 0° a 360° sull'asse orizzontale. |
+| **HDRI Rotation** | Ruota l'ambiente da 0° a 360° sull'asse orizzontale. |
 | **Sensitivity** | Imposta i gradi applicati per ogni pixel trascinato. |
 | **Drag Target** | Sceglie cosa controllare con Shift + trascinamento destro. |
 | **Shadows** | Attiva o disattiva le ombre mantenendo invariati HDRI e preset luce. |

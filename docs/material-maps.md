@@ -35,7 +35,8 @@ Quando disattivi il match, Orbit Light ripristina la precedente gestione colore 
 
 ## Bake Missing AO
 
-Se il modello non contiene una mappa di occlusione, scegli **512 px**, **1K**, **2K** o **4K**, imposta **Bake Folder** e premi **Bake Missing AO**. Il bake calcola una self-occlusion dal modello corrente e non richiede una coppia high poly/low poly.
+Se il modello non contiene una mappa di occlusione, scegli **512 px**, **1K**, **2K** o **4K**, imposta **Bake Folder** in **Quick Output → Bake Settings** e premi **Bake Missing AO**. Il bake calcola una self-occlusion dal modello corrente e non richiede una coppia high poly/low poly.
 
-!!! warning "Bake completo"
-    Nella versione 1.13.94 il bake della sola AO mancante è operativo. **Bake Calibrated Textures** è ancora disabilitato: il motore che trasferirà tutte le correzioni nelle texture finali è in sviluppo.
+## Bake delle texture calibrate
+
+Nella 1.14.0 di prova, **Quick Output → Review & Bake Textures** salva **Base Color** e **Roughness** come nuovi PNG sulle UV esistenti, senza incorporare la luce HDRI o le luci di scena. Prima di procedere controlla oggetti Working, materiali, UV e destinazione. Gli altri canali non fanno parte di questo bake.

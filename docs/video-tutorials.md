@@ -1,6 +1,6 @@
 # Video Tutorials
 
-Questa sezione raccoglierà i video aggiornati per l'interfaccia **1.13.94**.
+Questa sezione raccoglierà i video aggiornati per l'interfaccia della **versione di prova 1.14.0**.
 
 ## Argomenti previsti
 

@@ -46,4 +46,4 @@ Nella cartella **Output Folder**. Il valore predefinito è `//orbit_light_captur
 
 ## Bake ed export sono completi?
 
-Nella 1.13.94 sono operativi **Bake Missing AO**, Capture, MP4 e GIF. Il bake completo delle texture calibrate e l'export automatico FBX/OBJ/GLB sono ancora in sviluppo.
+Nella 1.14.0 di prova sono operativi **Bake Missing AO**, **Capture View**, MP4/GIF e il bake calibrato di **Base Color** e **Roughness**. L’export automatico FBX/OBJ/GLB non è incluso.
