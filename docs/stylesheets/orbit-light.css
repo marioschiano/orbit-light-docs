@@ -79,14 +79,22 @@ html.ol-imgdialog-open { overflow: hidden; overscroll-behavior: none; }
   width: auto; height: auto; object-fit: contain; touch-action: none;
   user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
 }
-/* Match the ScanReady lightbox close button, including its initial focus state. */
+/* ScanReady uses a larger close button on desktop and a compact one on mobile. */
 .ol-imgdialog__close {
   -webkit-appearance: none; appearance: none;
   display: block; position: fixed; z-index: 3;
-  top: 12px; right: 12px;
-  width: 52px; height: 52px; padding: 0; box-sizing: border-box;
-  color: #fff; background: #20242c; border: 1px solid #fff; border-radius: 50%;
-  font-size: 32px; line-height: 44px; text-align: center;
+  top: 1rem; right: 1rem;
+  width: 2.8rem; height: 2.8rem; padding: 0; box-sizing: border-box;
+  color: #fff; background: rgba(20, 23, 30, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.55); border-radius: 50%;
+  font-size: 2rem; line-height: 1; text-align: center;
   box-shadow: none; outline: 0; cursor: pointer;
 }
-.ol-imgdialog__close:hover, .ol-imgdialog__close:focus { background: #20242c; outline: 0; box-shadow: none; }
+.ol-imgdialog__close:hover, .ol-imgdialog__close:focus-visible { background: #4caf50; }
+@media screen and (max-width: 720px) {
+  .ol-imgdialog__close, .ol-imgdialog__close:hover {
+    top: 12px; right: 12px; width: 52px; height: 52px;
+    background: #20242c; border-color: #fff;
+    font-size: 32px; line-height: 44px;
+  }
+}

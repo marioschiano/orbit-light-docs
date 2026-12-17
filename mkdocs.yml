@@ -49,7 +49,7 @@ markdown_extensions:
   - md_in_html
 
 extra_css:
-  - stylesheets/orbit-light.css?v=2
+  - stylesheets/orbit-light.css?v=3
 
 extra_javascript:
   - javascripts/orbit-light-image-preview.js?v=1
